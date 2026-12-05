@@ -1,0 +1,30 @@
+WEEK13ASSIGNMENT SITEMAP
+Hobby: Learning about cars and car ownership
+
+PAGE NAVIGATION
+
+Home (index.html)
+- Introduces my interest in cars and the website.
+- Links to About and Car Insurance Tips.
+
+About (about.html)
+- Explains why I enjoy learning about cars and car ownership.
+- Links to Home and Car Insurance Tips.
+
+Car Insurance Tips (resources.html)
+- Shares my research about ways to save money on car insurance.
+- Links to Home and About.
+
+PROJECT FILE STRUCTURE
+
+Week13Assignment/
+├── index.html
+├── about.html
+├── resources.html
+├── websiteplan.txt
+├── sitemap.txt
+├── README.md
+├── css/
+│   └── styles.css
+└── images/
+    └── Images used on the website
